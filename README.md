@@ -6,7 +6,8 @@
 ![Python](https://img.shields.io/badge/Python-000?logo=python&logoColor=white)
 -->
 
-> Cornell CS graduate. Keeping up with Machine Learning. Building software that feels intuitive. 
+> Cornell CS graduate. Keeping up with Machine Learning. Building software that feels intuitive.  
+<!-- > Dec 2026: Building tech that sees through walls @ [Initium](https://initiumtechnologies.com) -->
 
 <!--
 ## Projects
